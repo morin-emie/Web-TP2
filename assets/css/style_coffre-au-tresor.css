@@ -1,0 +1,194 @@
+.arriere-plan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/coffre_au_tresor.jpg");
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.terminal {
+  background: linear-gradient(135deg, #f5dfb0, #fcebc9, #e9d2a1);
+  border: 5px double #8b6b36;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.6);
+  color: #382515;
+  font-family: Georgia, serif;
+  color: #301b10;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 2px #b99a68;
+}
+
+.book-button {
+  position: absolute;
+  top: 1200px;
+  left: 1450px;
+  width: 190px;
+  height: 90px;
+  cursor: pointer;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background: rgba(0, 0, 0, 0.75);
+
+  justify-content: center;
+  align-items: center;
+}
+
+.popup:target {
+  display: flex;
+}
+
+.popup-content {
+  position: relative;
+  background: #f5dfb0;
+  border: 6px double #8b6b36;
+  margin: auto;
+  min-height: 200px;
+  box-shadow: 0 0 20px black;
+  color: #382515;
+  font-family: Georgia, serif;
+  align-items: center; /* Horizontal centering */
+  text-align: center;
+  position: relative;
+
+  width: 600px;
+  max-width: 90vw;
+  max-height: 90vh;
+
+  box-sizing: border-box;
+  overflow-y: auto;
+
+  background: #f5dfb0;
+  border: 6px double #8b6b36;
+  padding: 30px;
+}
+
+.popup-content img {
+  width: 400px;
+  height: auto;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+
+  color: #382515;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.chest-button {
+  position: absolute;
+  top: 830px;
+  left: 850px;
+  width: 380px;
+  height: 250px;
+  cursor: pointer;
+  border-radius: 0 20% 50% 25%;
+}
+
+.archive-panel {
+  margin: auto;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+  font-family: "Courier New", monospace;
+  color: #d5d9e0;
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+  background: #f5dfb0;
+  border: 3px solid #8b6b36;
+  border-radius: 15px;
+  padding: 25px 15px;
+}
+
+.archive-panel h1 {
+  color: #3c2d14;
+  font-size: 34px;
+  font-weight: bold;
+  margin-bottom: 35px;
+}
+
+.description {
+  font-size: 23px;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.keypad a {
+  text-align: center;
+}
+
+.code-display {
+  background: #f8f8ff;
+  border: 2px solid #676767;
+  border-radius: 8px;
+
+  width: 400px;
+  padding: 18px;
+  margin: 0 auto 35px;
+
+  display: flex;
+  justify-content: space-evenly;
+
+  color: #404040;
+  font-size: 42px;
+  font-weight: bold;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+  justify-content: center;
+  gap: 12px;
+}
+
+.keypad button {
+  width: 80px;
+  height: 80px;
+  font-size: 28px;
+}
+
+.keypad a {
+  width: 80px;
+  height: 80px;
+  align-items: center;
+  background: #222831;
+  border: 2px solid #414751;
+  border-radius: 12px;
+  justify-content: center;
+  color: #d5d9e0;
+  font-size: px;
+  font-weight: bold;
+  text-align: center;
+  display: flex;
+  cursor: pointer;
+}
+
+.keypad a:hover {
+  background: #343e4b;
+  border-color: #686d73;
+}
+
+#chest-window:target {
+  display: flex !important;
+}
+
+.popup:target {
+  display: flex;
+}

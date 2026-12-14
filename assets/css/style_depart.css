@@ -1,0 +1,37 @@
+.arriere-plan {
+  position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image:url("../img/cellule.jpg");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.terminal {
+    background: linear-gradient(135deg,#f5dfb0, #fcebc9, #e9d2a1);
+    border: 5px double #8b6b36;
+    border-radius: 4px;
+    padding: 20px;
+    box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.6);
+    color: #382515;
+    font-family: Georgia, serif;
+    color: #301b10;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 2px #b99a68;
+}
+
+.transparent-button {
+    display: block;
+    position: absolute;
+    top: 1240px;
+    left: 1900px;
+    width: 400px;
+    height: 65px;
+    background: transparent;
+    cursor: pointer;
+
+}

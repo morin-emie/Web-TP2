@@ -1,0 +1,97 @@
+.arriere-plan {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url("../img/bureau.jpg");
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.terminal {
+  background: linear-gradient(135deg, #f5dfb0, #fcebc9, #e9d2a1);
+  border: 5px double #8b6b36;
+  border-radius: 4px;
+  padding: 20px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.6);
+  color: #382515;
+  font-family: Georgia, serif;
+  color: #301b10;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 2px 2px 2px #b99a68;
+}
+
+.book-button {
+  position: absolute;
+  top: 535px;
+  left: 1400px;
+  width: 100px;
+  height: 150px;
+  cursor: pointer;
+}
+
+/* Popup background */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.75);
+  justify-content: center;
+  align-items: center;
+}
+
+/* Make popup appear when clicked */
+.popup:target {
+  display: flex;
+}
+
+/* Actual window */
+.popup-content {
+  position: relative;
+  background: #f5dfb0;
+  border: 6px double #8b6b36;
+  padding: 40px;
+  margin: auto;
+  width: 450px;
+  min-height: 200px;
+  box-shadow: 0 0 20px black;
+  color: #382515;
+  font-family: Georgia, serif;
+  align-items: center; /* Horizontal centering */
+  text-align: center;
+}
+
+/* Close button */
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  color: #382515;
+  text-decoration: none;
+  font-size: 22px;
+}
+
+.drawer-button {
+  position: absolute;
+  top: 1000px;
+  left: 450px;
+  width: 200px;
+  height: 75px;
+  cursor: pointer;
+}
+
+.map-button {
+  position: absolute;
+  top: 730px;
+  left: 450px;
+  width: 300px;
+  height: 200px;
+  cursor: pointer;
+  border-radius: 60% 0% 100% 0%;
+}
